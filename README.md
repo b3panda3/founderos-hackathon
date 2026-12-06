@@ -320,6 +320,13 @@ founderos-hackathon/
 - [x] Demo video
 - [x] Slide deck PDF
 
+**Individual Contributors:**
+https://github.com/milkahm
+https://github.com/rckztools
+https://github.com/AyanAhamed333
+
+– Contributed to the development of this project.
+
 ## License
 
 MIT License — free to use, modify, and distribute.
